@@ -254,7 +254,6 @@
         (ok (get amount payment))
     )
 )
-
 ;; Refund expired payment
 (define-public (refund-expired-payment (payment-id uint))
     (let (
