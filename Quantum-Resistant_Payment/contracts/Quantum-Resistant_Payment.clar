@@ -178,7 +178,6 @@
         (ok payment-id)
     )
 )
-
 ;; Add signature to payment (quantum-resistant multi-sig)
 (define-public (add-payment-signature (payment-id uint) (signature-hash (buff 32)))
     (let (
