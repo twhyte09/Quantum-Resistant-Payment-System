@@ -212,7 +212,6 @@
         )
     )
 )
-
 ;; Claim payment with quantum-resistant verification
 (define-public (claim-payment 
     (payment-id uint) 
