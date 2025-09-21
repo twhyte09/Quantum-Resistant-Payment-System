@@ -119,7 +119,6 @@
         )
     )
 )
-
 ;; Create quantum-resistant commitment hash
 (define-private (create-commitment (secret (buff 32)) (amount uint) (recipient principal) (nonce uint))
     (let (
