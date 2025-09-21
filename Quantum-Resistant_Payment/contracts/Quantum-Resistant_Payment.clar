@@ -94,7 +94,6 @@
         ))
     )
 )
-
 ;; Check if signer is authorized
 (define-read-only (is-authorized-signer (signer principal))
     (match (map-get? authorized-signers { signer: signer })
