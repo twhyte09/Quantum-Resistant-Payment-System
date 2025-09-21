@@ -132,7 +132,6 @@
         (sha256 final-concat)
     )
 )
-
 ;; Create a quantum-resistant payment
 (define-public (create-payment 
     (recipient principal) 
