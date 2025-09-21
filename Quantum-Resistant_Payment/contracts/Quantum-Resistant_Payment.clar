@@ -84,7 +84,6 @@
         ))
     )
 )
-
 ;; Function to remove authorized signer
 (define-public (remove-authorized-signer (signer principal))
     (begin
