@@ -52,7 +52,6 @@
     { user: principal }
     { current-nonce: uint }
 )
-
 ;; Global payment counter
 (define-data-var payment-counter uint u0)
 
