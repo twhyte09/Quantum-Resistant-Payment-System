@@ -74,7 +74,6 @@
         current-ts
     )
 )
-
 ;; Function to add authorized signer (only contract owner)
 (define-public (add-authorized-signer (signer principal))
     (begin
